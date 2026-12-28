@@ -1,0 +1,1 @@
+Documenting my journey of learning Python, starting with programming fundamentals and gradually progressing through conditional logic, loops, strings, data structures, functions, pattern problems, and algorithmic challenges. Focused on strengthening logical thinking, developing problem-solving skills, and writing efficient, optimized code through consistent practice.
